@@ -11,6 +11,8 @@ This is a React Native Expo application using Tamagui UI components to create a 
 
 ## Getting Started
 
+This project uses Expo SDK 58, which needs Node.js 22.13 or later (22.x), 24.3 or later (24.x), or 26 and up.
+
 To run this application locally:
 
 1. Clone the repository
